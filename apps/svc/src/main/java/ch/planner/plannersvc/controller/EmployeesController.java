@@ -1,21 +1,14 @@
 package ch.planner.plannersvc.controller;
 
 import ch.planner.plannersvc.api.EmployeesApi;
-import ch.planner.plannersvc.api.UserApi;
 import ch.planner.plannersvc.auth.IsUser;
 import ch.planner.plannersvc.auth.SessionState;
 import ch.planner.plannersvc.auth.WithSessionState;
 import ch.planner.plannersvc.controller.converter.EmployeeConverter;
-import ch.planner.plannersvc.controller.converter.EnumConverter;
-import ch.planner.plannersvc.controller.converter.UserConverter;
 import ch.planner.plannersvc.dto.EmployeeDto;
 import ch.planner.plannersvc.dto.EmployeeProperties;
-import ch.planner.plannersvc.dto.LanguageDto;
-import ch.planner.plannersvc.dto.UserDto;
 import ch.planner.plannersvc.model.Employee;
-import ch.planner.plannersvc.model.Language;
 import ch.planner.plannersvc.service.EmployeeService;
-import ch.planner.plannersvc.service.UserService;
 import java.util.List;
 import lombok.AllArgsConstructor;
 import lombok.extern.slf4j.Slf4j;

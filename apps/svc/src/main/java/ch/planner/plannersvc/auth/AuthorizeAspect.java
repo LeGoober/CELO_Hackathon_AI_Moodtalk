@@ -37,6 +37,7 @@ public class AuthorizeAspect {
   @Before("isUserPointcut()")
   public void isUser(final JoinPoint joinPoint) {
     final Method method = ((MethodSignature) joinPoint.getSignature()).getMethod();
+    @SuppressWarnings("unused")
     IsUser annotation = method.getAnnotation(IsUser.class);
 
     if (sessionState.getUser() == null) {

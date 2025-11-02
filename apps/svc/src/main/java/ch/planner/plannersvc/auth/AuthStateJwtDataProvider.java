@@ -11,6 +11,7 @@ public class AuthStateJwtDataProvider {
 
   private final JwtAuthenticationToken token;
   private final UserRepository userRepository;
+  @SuppressWarnings("unused")
   private final HttpServletRequest request;
 
   private boolean userLoaded = false;

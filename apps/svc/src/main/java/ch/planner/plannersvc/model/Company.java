@@ -1,7 +1,6 @@
 package ch.planner.plannersvc.model;
 
 import ch.planner.plannersvc.model.base.BaseEntity;
-import ch.planner.plannersvc.model.base.CompanyAwareBaseEntity;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
